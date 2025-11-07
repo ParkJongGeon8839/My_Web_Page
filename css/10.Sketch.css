@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  min-height: 100vh;
+  padding-top: 120px;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+  color: #333;
+  font-size: 24px;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.image-container {
+  max-width: 900px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px 0;
+  z-index: 1000;
+}
+
+.header-nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 5px 10px; /* Main 페이지와 동일하게 */
+  border-radius: 20px;
+  transition: all 0.3s;
+  background: #f8f9fa;
+  font-size: 16px;
+}
+
+.header-nav a:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px 0;
+  z-index: 1000;
+  text-align: center;
+}
+
+footer p {
+  color: #666;
+  margin: 0;
+  font-size: 14px;
+}
+
+#text-width {
+  height: 100px;
+  font-size: 50px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .image-container {
+    padding: 20px;
+    margin: 0 10px;
+  }
+
+  .header-nav {
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .header-nav a {
+    padding: 6px 15px;
+    font-size: 14px;
+  }
+}
+
+/* 드래그, 선택 방지 */
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none; /* 모바일 길게 누르기 방지 */
+  -webkit-tap-highlight-color: transparent;
+  pointer-events: none; /* 이미지 클릭 불가 (완벽히 보호용) */
+}
+
+body {
+  -webkit-user-select: none;
+  user-select: none;
+}
